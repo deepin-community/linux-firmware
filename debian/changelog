@@ -1,3 +1,10 @@
+linux-firmware (20250310.git9e1370d3-0ubuntu1deepin22+upstream.20261218) unstable; urgency=medium
+
+  * Update amdgpu firmware for Strix (GC 11.0.0) and DCN 3.5 from
+    upstream linux-firmware main
+
+ -- rewine <luhongxu@deepin.org>  Fri, 18 Dec 2026 18:25:47 +0800
+
 linux-firmware (20250310.git9e1370d3-0ubuntu1deepin22) unstable; urgency=medium
 
   * aic8800: add AIC8800M80X2P PCIe Wi-Fi/BT firmware
